@@ -1,0 +1,6 @@
+projectKey=CheckStyle-output-Analyzer
+serverUrl=http://localhost:9000
+serverVersion=25.10.0.114319
+dashboardUrl=http://localhost:9000/dashboard?id=CheckStyle-output-Analyzer
+ceTaskId=f44f6d78-a512-4745-8ada-9728627d16af
+ceTaskUrl=http://localhost:9000/api/ce/task?id=f44f6d78-a512-4745-8ada-9728627d16af
